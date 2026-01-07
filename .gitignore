@@ -1,0 +1,85 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# --------------------
+# Environment Variables
+# --------------------
+.env
+.env.*
+!.env.example
+
+# --------------------
+# Logs & Runtime Files
+# --------------------
+*.log
+logs/
+*.pid
+
+# --------------------
+# Database
+# --------------------
+*.sqlite3
+*.db
+
+# --------------------
+# FastAPI / Uvicorn
+# --------------------
+*.sock
+
+# --------------------
+# Testing / Coverage
+# --------------------
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+
+# --------------------
+# Caches
+# --------------------
+.cache/
+.mypy_cache/
+.pytype/
+.pyright/
+
+# --------------------
+# IDE / Editor
+# --------------------
+.vscode/
+.idea/
+*.iml
+
+# --------------------
+# OS Files
+# --------------------
+.DS_Store
+Thumbs.db
+
+# --------------------
+# Build / Packaging
+# --------------------
+dist/
+build/
+*.egg-info/
+
+# --------------------
+# Alembic (if migrations generate cache)
+# --------------------
+alembic/versions/__pycache__/
+
+# --------------------
+# Secrets / Keys
+# --------------------
+*.pem
+*.key
